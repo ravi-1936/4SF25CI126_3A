@@ -31,8 +31,3 @@ A simple, beginner-friendly EDA and Feature Engineering project on the **Google 
 3. **Task 3:** Plots 8 basic Matplotlib charts inline (no saved image files) and prints 10 observations directly from the data.
 4. **Task 4:** Creates 16 engineered features (date/time, math/log transforms, revenue proxy, genre parsing, binning, and category aggregations) and validates their nulls and data types.
 5. **Task 5:** Compares original vs. processed shapes and exports `googleplaystore_processed.csv`.
-
-## Submission Checklist
-- Rename your **public** GitHub repository to `USN_SECTION` (for example, `4SF35CI223_3C`).
-- Run the notebook once so `googleplaystore.csv` and `googleplaystore_processed.csv` are created.
-- Upload `playstore_analysis.ipynb`, `googleplaystore.csv`, `googleplaystore_processed.csv`, `README.md`, and `requirements.txt`.
